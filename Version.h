@@ -6,7 +6,7 @@
 
 // To update version numbers, edit ..\build\build_dates.msbuild
 #define RMA_VERSION_MAJOR 9
-#define RMA_VERSION_MINOR 1
+#define RMA_VERSION_MINOR 2
 
 ////////////////////////////////////////////////////////////////
 //
@@ -14,8 +14,8 @@
 // first step in each build.
 //
 #define RMA_VERSION_YEAR   2026
-#define RMA_VERSION_MONTH  11
-#define RMA_VERSION_DATE   11
+#define RMA_VERSION_MONTH  12
+#define RMA_VERSION_DATE   8
 #define RMA_VERSION_HOUR   13
 #define RMA_VERSION_MINUTE 0
 
@@ -35,8 +35,8 @@
 //     3 = build system release build
 #define RMA_VERSION_BRANCH 2
 
-#define VERSION_WITH_COMMAS  9,1,26315,13002
-#define VERSION_WITH_PERIODS 9.1.26315.13002
+#define VERSION_WITH_COMMAS  9,2,26342,13002
+#define VERSION_WITH_PERIODS 9.2.26342.13002
 #define COPYRIGHT "Copyright (C) 1993-2026, Robert McNeel & Associates. All Rights Reserved."
 #define SPECIAL_BUILD_DESCRIPTION "Rhino 9"
 
@@ -44,11 +44,11 @@
 #define RMA_VERSION_NUMBER_MAJOR_WSTRING L"9"
 #define RMA_PREVIOUS_VERSION_NUMBER_MAJOR_WSTRING L"8"
 
-#define RMA_VERSION_NUMBER_SR_STRING   "SR1"
-#define RMA_VERSION_NUMBER_SR_WSTRING L"SR1"
+#define RMA_VERSION_NUMBER_SR_STRING   "SR2"
+#define RMA_VERSION_NUMBER_SR_WSTRING L"SR2"
 
-#define RMA_VERSION_WITH_PERIODS_STRING   "9.1.26315.13002"
-#define RMA_VERSION_WITH_PERIODS_WSTRING L"9.1.26315.13002"
+#define RMA_VERSION_WITH_PERIODS_STRING   "9.2.26342.13002"
+#define RMA_VERSION_WITH_PERIODS_WSTRING L"9.2.26342.13002"
 
 // BEGIN - OBSOLETE SVN INFORMATION ////////////////////////////
 ////////////////////////////////////////////////////////////////
@@ -58,7 +58,7 @@
 // the git revision SHA-1 hash in hexadecimal format.
 
 // OBSOLETE - current set to git hash
-#define RMA_SRC_SVN_REVISION "563c20f6ad773840aa4a18d7f71af598e190e59f"
+#define RMA_SRC_SVN_REVISION "4ff3ca762f68ac3294dede617053366611d7217b"
 
 // OBSOLETE - never changed
 #define RMA_SRC_SVN_BRANCH ""

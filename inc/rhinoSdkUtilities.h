@@ -3254,8 +3254,10 @@ Remarks:
   For point clouds and point grids, the points within tolerance of the plane are returned in points
   when m_bPointCloudAsPoints is true, all of them. Otherwise they are returned as one polyline in
   curves, or in points when there is only one, and points closer together than tolerance are merged.
-  A lock is held while the intersection computes missing trim polylines of a brep (RH-55441).
-  Other data cached on pGeometry is not protected from other threads.
+  A brep the call cuts, or reads to copy a face, is first prepared under a lock: its trim polylines,
+  trim boxes, edge parameters and bounding boxes are built, so the cut only reads it and calls on
+  several threads run at the same time. A brep that cannot be prepared is cut under the lock.
+  Data cached on other geometry is not protected from other threads. RH-55441, RH-100093
 */
 RHINO_SDK_FUNCTION
 bool RhinoIntersectPlaneGeometry(

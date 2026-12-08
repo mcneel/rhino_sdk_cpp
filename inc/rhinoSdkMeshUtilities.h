@@ -841,7 +841,7 @@ int RhinoAlignVerticesInPlace(ON_SimpleArray<ON_Geometry*>& meshesSubdsAndPointc
 /*
 Description:
 Tests whether RhinoAlignVertices and RhinoAlignVerticesInPlace accept this geometry.
-Meshes, SubDs, point clouds and degree 1 curves are accepted.
+Meshes, SubDs, point clouds, points and degree 1 curves are accepted.
 Parameters:
 geometry - [in] The geometry to test. Can be null.
 Returns:

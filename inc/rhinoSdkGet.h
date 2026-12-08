@@ -805,6 +805,26 @@ public:
 
   /*
   Description:
+    Same as the AddCommandOptionColor above, and calls
+    CRhinoCommandOption::SetAllowAlpha.
+  Parameters:
+    bAllowAlpha - [in] if true, the color pickers show alpha and the
+        value is typed and shown as r,g,b,a, where a is opacity
+        (0 = transparent, 255 = opaque), the reverse of ON_Color::Alpha.
+        If false, the user cannot enter alpha. The overload above
+        keeps the RH-80976 behaviour, see CRhinoCommandOption::SetAllowAlpha.
+  Returns:
+    option index value (>0) or 0 if option cannot be added.
+  */
+  int AddCommandOptionColor(
+        CRhinoCommandOptionName option_name,
+        ON_Color* color_value,
+        const wchar_t* option_prompt,
+        bool bAllowAlpha
+        );
+
+  /*
+  Description:
     Add a command line option to toggle a setting.
   Parameters:
     option_name - [in] english option description 

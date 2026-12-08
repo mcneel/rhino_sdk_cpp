@@ -21,6 +21,9 @@
 	- RDK_DATETIME                Requests a callback for providing date/time information to the date-time or location controls.
 	- RDK_LOCATION                Requests a callback for providing location information to the date-time or location controls.
 	- RDK_CONTROLSET_ENABLE       Requests a general enable/disable callback.
+	- RDK_SET_CONTROL_WIDTH       Allows customization of the width of numeric edit boxes and color buttons.
+	                              CRhRdkContentFields::AddValuesToParamBlock() adds it automatically for any field
+	                              for which the content returns a width for RDK_CONTROL_WIDTH.
 
 */
 
@@ -99,6 +102,10 @@
 
 // Extra requirement to determine whether the control should be enabled or disabled.
 #define RDK_CONTROLSET_ENABLE           L"control-set-enable"  // Specifies 'control set enable' extra requirement. Implied return value must be vtBool.
+
+// Extra requirement for control width. Implemented in Rhino 9.
+#define RDK_SET_CONTROL_WIDTH           L"set-control-width"   // Specifies 'set control width' extra requirement.
+#define RDK_CONTROL_WIDTH               L"control-width"       // ---- Width in pixels of each numeric edit box or color button (int).
 
 #define RDK_UI_HINT                     L"ui-hint"             // Gets the Ui hint for a specific parameter.  This may result in specific extra requirements being added.
 

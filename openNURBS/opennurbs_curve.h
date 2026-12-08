@@ -1810,7 +1810,7 @@ public:
   /// curve's.
   /// </param>
   /// <param name="bMakeSubDFriendly">
-  /// If true, the result is converted to a SubD friendly curve.
+  /// If true, the result is converted to a SubD curve (SubD compatible and tagged).
   /// </param>
   /// <param name="destination_nurbs_curve">
   /// If not nullptr, the result is returned here. Otherwise the result is

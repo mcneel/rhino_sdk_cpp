@@ -97,6 +97,8 @@ public:
                                       // 3 = angle in radians
   char m_flags; // 0x01 = option value is displayed as "Varies"
                 // 0x02 - empty string allowed in string mode
+                // 0x04 - color option value can have alpha
+                // 0x08 - SetAllowAlpha has been called
   char m_reserved[2];
 
   ON_Color m_color_option_value;
@@ -152,5 +154,16 @@ public:
   // If true an empty string is allowed when type is string_option
   void SetAllowEmptyString(bool bAccept);
   bool AllowEmptyString() const;
+
+  // If true a color_option value can have alpha: the color pickers show it, and the value is
+  // typed and shown as r,g,b,a, where a is opacity (255 = opaque) as in the color pickers.
+  // If false the user cannot enter alpha: the color prompt accepts r,g,b,a and drops the alpha,
+  // and its ColorPicker option shows no alpha. Without a call the option keeps the RH-80976
+  // behaviour: the color prompt accepts r,g,b,a, with a as transparency, and its ColorPicker
+  // option shows alpha.
+  void SetAllowAlpha(bool bAllowAlpha);
+  bool AllowAlpha() const;
+  // True once SetAllowAlpha has been called
+  bool AllowAlphaIsSet() const;
 };
 

@@ -571,6 +571,22 @@ public:
 
   /*
   Description:
+    Same as SetTarget(target_location, bUpdateCameraLocation), with
+    control over the view stack.
+  Parameters:
+    bAddToViewStack - [in] if true, the new viewport is
+        added to view stack so UndoView will restore the previous one.
+        If false, the viewport is not added to view stack, which is useful if
+        this is called from dynamic view manipulation.
+  */
+  void SetTarget(
+         ON_3dPoint target_location,
+         BOOL32 bUpdateCameraLocation,
+         BOOL32 bAddToViewStack
+         );
+
+  /*
+  Description:
     Set viewport camera location and target location.  By default
     the camera direction vector is changed so that it is parallel 
     to the vector from the camera location to the target location.
@@ -640,6 +656,22 @@ public:
 
   /*
   Description:
+    Same as SetCameraLocation(camera_location, bUpdateTargetLocation),
+    with control over the view stack.
+  Parameters:
+    bAddToViewStack - [in] if true, the new viewport is
+        added to view stack so UndoView will restore the previous one.
+        If false, the viewport is not added to view stack, which is useful if
+        this is called from dynamic view manipulation.
+  */
+  void SetCameraLocation(
+         ON_3dPoint camera_location,
+         BOOL32 bUpdateTargetLocation,
+         BOOL32 bAddToViewStack
+         );
+
+  /*
+  Description:
     Set viewport camera direction.  By default the target
     location is changed so that the vector from the camera
     location to the target is parallel to the camera direction.
@@ -666,6 +698,22 @@ public:
   void SetCameraDirection(
          ON_3dVector camera_direction,
          BOOL32 bUpdateTargetLocation = true
+         );
+
+  /*
+  Description:
+    Same as SetCameraDirection(camera_direction, bUpdateTargetLocation),
+    with control over the view stack.
+  Parameters:
+    bAddToViewStack - [in] if true, the new viewport is
+        added to view stack so UndoView will restore the previous one.
+        If false, the viewport is not added to view stack, which is useful if
+        this is called from dynamic view manipulation.
+  */
+  void SetCameraDirection(
+         ON_3dVector camera_direction,
+         BOOL32 bUpdateTargetLocation,
+         BOOL32 bAddToViewStack
          );
 
   // Returns:

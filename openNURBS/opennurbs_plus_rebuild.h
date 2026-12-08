@@ -885,7 +885,7 @@ public:
   /// tangents match the source's.
   /// </param>
   /// <param name="bMakeSubDFriendly">
-  /// If true, the rebuilt curve is converted to a SubD friendly curve.
+  /// If true, the rebuilt curve is converted to a SubD curve (SubD compatible and tagged).
   /// </param>
   /// <param name="destination">
   /// The rebuilt curve is returned here.
